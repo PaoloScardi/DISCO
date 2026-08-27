@@ -30,7 +30,7 @@ If you use DISCO, please cite:
 
 Malagutti, M. A., D’Incau, M., & Scardi, P.
 *Journal of Applied Crystallography* (2026).
-DOI: (to be added)
+DOI: https://doi.org/10.1107/S1600576726007053
 
 The theoretical basis follows:
 
